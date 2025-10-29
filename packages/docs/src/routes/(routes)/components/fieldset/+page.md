@@ -23,14 +23,14 @@ classnames:
 
 <fieldset class="fieldset w-xs">
   <legend class="fieldset-legend">Page title</legend>
-  <input type="text" class="input" placeholder="My awesome page" />
+  <input class="input" placeholder="My awesome page" />
   <p class="label">You can edit page title later on from settings</p>
 </fieldset>
 
 ```html
 <fieldset class="$$fieldset">
   <legend class="$$fieldset-legend">Page title</legend>
-  <input type="text" class="$$input" placeholder="My awesome page" />
+  <input class="$$input" placeholder="My awesome page" />
   <p class="$$label">You can edit page title later on from settings</p>
 </fieldset>
 ```
@@ -39,14 +39,14 @@ classnames:
 
 <fieldset class="fieldset w-xs bg-base-200 border border-base-300 p-4 rounded-box">
   <legend class="fieldset-legend">Page title</legend>
-  <input type="text" class="input" placeholder="My awesome page" />
+  <input class="input" placeholder="My awesome page" />
   <p class="label">You can edit page title later on from settings</p>
 </fieldset>
 
 ```html
 <fieldset class="$$fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
   <legend class="$$fieldset-legend">Page title</legend>
-  <input type="text" class="$$input" placeholder="My awesome page" />
+  <input class="$$input" placeholder="My awesome page" />
   <p class="$$label">You can edit page title later on from settings</p>
 </fieldset>
 ```
@@ -56,11 +56,11 @@ classnames:
 <fieldset class="fieldset w-xs bg-base-200 border border-base-300 p-4 rounded-box">
   <legend class="fieldset-legend">Page details</legend>
   <label class="label">Title</label>
-  <input type="text" class="input" placeholder="My awesome page" />
+  <input class="input" placeholder="My awesome page" />
   <label class="label">Slug</label>
-  <input type="text" class="input" placeholder="my-awesome-page" />
+  <input class="input" placeholder="my-awesome-page" />
   <label class="label">Author</label>
-  <input type="text" class="input" placeholder="Name" />
+  <input class="input" placeholder="Name" />
 </fieldset>
 
 ```html
@@ -68,13 +68,13 @@ classnames:
   <legend class="$$fieldset-legend">Page details</legend>
 
   <label class="$$label">Title</label>
-  <input type="text" class="$$input" placeholder="My awesome page" />
+  <input class="$$input" placeholder="My awesome page" />
 
   <label class="$$label">Slug</label>
-  <input type="text" class="$$input" placeholder="my-awesome-page" />
+  <input class="$$input" placeholder="my-awesome-page" />
 
   <label class="$$label">Author</label>
-  <input type="text" class="$$input" placeholder="Name" />
+  <input class="$$input" placeholder="Name" />
 </fieldset>
 ```
 
@@ -83,7 +83,7 @@ classnames:
 <fieldset class="fieldset w-xs bg-base-200 border border-base-300 p-4 rounded-box">
   <legend class="fieldset-legend">Settings</legend>
   <div class="join">
-    <input type="text" class="input join-item" placeholder="Product name" />
+    <input class="input join-item" placeholder="Product name" />
     <button class="btn join-item">save</button>
   </div>
 </fieldset>
@@ -92,7 +92,7 @@ classnames:
 <fieldset class="$$fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
   <legend class="$$fieldset-legend">Settings</legend>
   <div class="$$join">
-    <input type="text" class="$$input $$join-item" placeholder="Product name" />
+    <input class="$$input $$join-item" placeholder="Product name" />
     <button class="$$btn $$join-item">save</button>
   </div>
 </fieldset>

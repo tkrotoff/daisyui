@@ -116,7 +116,7 @@ Pikaday is a JS datepicker library and you can use it from CDN or as a JS depend
 
 ```html:html
 <script src="https://cdn.jsdelivr.net/npm/pikaday/pikaday.js"></script>
-<input type="text" class="$$input $$pika-single" id="myDatepicker">
+<input class="$$input $$pika-single" id="myDatepicker">
 <script>
   var picker = new Pikaday({ field: document.getElementById('myDatepicker') });
 </script>
@@ -141,7 +141,7 @@ npm i pikaday
   });
 </script>
 
-<input type="text" class="$$input $$pika-single"  bind:this={myDatepicker} value="Pick a day" />
+<input class="$$input $$pika-single"  bind:this={myDatepicker} value="Pick a day" />
 ```
 
 ### Pikaday Vue Example
@@ -161,7 +161,7 @@ export default {
 };
 </script>
 <template>
-  <input type="text" class="$$input $$pika-single" ref="myDatepicker" value="Pick a day"/>
+  <input class="$$input $$pika-single" ref="myDatepicker" value="Pick a day"/>
 </template>
 ```
 
@@ -183,7 +183,7 @@ export default function App() {
     return () => picker.destroy();
   }, []);
   return (
-    <input type="text" className="$$input $$pika-single" defaultValue="Pick a date" ref={myDatepicker} />
+    <input className="$$input $$pika-single" defaultValue="Pick a date" ref={myDatepicker} />
   );
 }
 ```

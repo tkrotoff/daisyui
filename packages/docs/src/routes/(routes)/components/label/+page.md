@@ -19,24 +19,24 @@ classnames:
 ### ~Label for input
 <label class="input">
   <span class="label">https://</span>
-  <input type="text" placeholder="URL" />
+  <input placeholder="URL" />
 </label>
 
 ```html
 <label class="$$input">
   <span class="$$label">https://</span>
-  <input type="text" placeholder="URL" />
+  <input placeholder="URL" />
 </label>
 ```
 ### ~Label for input at the end
 <label class="input">
-  <input type="text" placeholder="domain name" />
+  <input placeholder="domain name" />
   <span class="label">.com</span>
 </label>
 
 ```html
 <label class="$$input">
-  <input type="text" placeholder="domain name" />
+  <input placeholder="domain name" />
   <span class="$$label">.com</span>
 </label>
 ```
@@ -84,53 +84,53 @@ classnames:
 ```html
 <label class="$$floating-label">
   <span>Your Email</span>
-  <input type="text" placeholder="mail@site.com" class="$$input $$input-md" />
+  <input placeholder="mail@site.com" class="$$input $$input-md" />
 </label>
 ```
 
 ### ~Floating Label with Different Sizes
 <div class="grid gap-4 w-xs">
   <label class="floating-label">
-    <input type="text" placeholder="Extra Small" class="input input-xs" />
+    <input placeholder="Extra Small" class="input input-xs" />
     <span>Extra Small</span>
   </label>
   <label class="floating-label">
-    <input type="text" placeholder="Small" class="input input-sm" />
+    <input placeholder="Small" class="input input-sm" />
     <span>Small</span>
   </label>
   <label class="floating-label">
-    <input type="text" placeholder="Medium" class="input input-md" />
+    <input placeholder="Medium" class="input input-md" />
     <span>Medium</span>
   </label>
   <label class="floating-label">
-    <input type="text" placeholder="Large" class="input input-lg" />
+    <input placeholder="Large" class="input input-lg" />
     <span>Large</span>
   </label>
   <label class="floating-label">
-    <input type="text" placeholder="Extra Large" class="input input-xl" />
+    <input placeholder="Extra Large" class="input input-xl" />
     <span>Extra Large</span>
   </label>
 </div>
 
 ```html
 <label class="$$floating-label">
-  <input type="text" placeholder="Extra Small" class="$$input $$input-xs" />
+  <input placeholder="Extra Small" class="$$input $$input-xs" />
   <span>Extra Small</span>
 </label>
 <label class="$$floating-label">
-  <input type="text" placeholder="Small" class="$$input $$input-sm" />
+  <input placeholder="Small" class="$$input $$input-sm" />
   <span>Small</span>
 </label>
 <label class="$$floating-label">
-  <input type="text" placeholder="Medium" class="$$input $$input-md" />
+  <input placeholder="Medium" class="$$input $$input-md" />
   <span>Medium</span>
 </label>
 <label class="$$floating-label">
-  <input type="text" placeholder="Large" class="$$input $$input-lg" />
+  <input placeholder="Large" class="$$input $$input-lg" />
   <span>Large</span>
 </label>
 <label class="$$floating-label">
-  <input type="text" placeholder="Extra Large" class="$$input $$input-xl" />
+  <input placeholder="Extra Large" class="$$input $$input-xl" />
   <span>Extra Large</span>
 </label>
 ```

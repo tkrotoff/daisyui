@@ -338,7 +338,7 @@ For Cally:
 ```
 For Pikaday:
 ```html
-<input type="text" class="input pika-single">
+<input class="input pika-single">
 ```
 For React Day Picker:
 ```html
@@ -1025,13 +1025,13 @@ For regular label:
 ```html
 <label class="input">
   <span class="label">{label text}</span>
-  <input type="text" placeholder="Type here" />
+  <input placeholder="Type here" />
 </label>
 ```
 For floating label:
 ```html
 <label class="floating-label">
-  <input type="text" placeholder="Type here" class="input" />
+  <input placeholder="Type here" class="input" />
   <span>{label text}</span>
 </label>
 ```

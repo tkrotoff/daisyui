@@ -415,7 +415,7 @@
                       clip-rule="evenodd"
                     />
                   </svg>
-                  <input type="text" placeholder="Search for events" />
+                  <input placeholder="Search for events" />
                 </label>
               </div>
               <div class="flex flex-col gap-2">
@@ -546,7 +546,7 @@
                       clip-rule="evenodd"
                     ></path>
                   </svg>
-                  <input type="text" class="grow" placeholder="Search" />
+                  <input class="grow" placeholder="Search" />
                 </label>
                 <button class="join-item btn btn-neutral">Find</button>
               </div>
@@ -593,7 +593,7 @@
                       d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM12.735 14c.618 0 1.093-.561.872-1.139a6.002 6.002 0 0 0-11.215 0c-.22.578.254 1.139.872 1.139h9.47Z"
                     ></path>
                   </svg>
-                  <input type="text" class="grow" placeholder="Username" />
+                  <input class="grow" placeholder="Username" />
                 </label>
               </div>
 

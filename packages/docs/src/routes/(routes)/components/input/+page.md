@@ -6,7 +6,7 @@ layout: components
 classnames:
   component:
     - class: input
-      desc: For <input type="text"> tag or a wrapper of <input type="text"> tag
+      desc: For <input> tag or a wrapper of <input> tag
   style:
     - class: input-ghost
       desc: ghost style
@@ -48,10 +48,10 @@ classnames:
 
 ### ~Text input
 
-<input type="text" placeholder="Type here" class="input" />
+<input placeholder="Type here" class="input" />
 
 ```html
-<input type="text" placeholder="Type here" class="$$input" />
+<input placeholder="Type here" class="$$input" />
 ```
 
 ### ~Text input with text label inside
@@ -67,11 +67,11 @@ classnames:
   </label>
   <label class="input">
     <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none" stroke="currentColor"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></g></svg>
-    <input type="text" class="grow" placeholder="index.php" />
+    <input class="grow" placeholder="index.php" />
   </label>
   <label class="input">
     Path
-    <input type="text" class="grow" placeholder="src/app/" />
+    <input class="grow" placeholder="src/app/" />
     <span class="badge badge-neutral badge-xs">Optional</span>
   </label>
 </div>
@@ -107,35 +107,35 @@ classnames:
       <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
     </g>
   </svg>
-  <input type="text" class="grow" placeholder="index.php" />
+  <input class="grow" placeholder="index.php" />
 </label>
 <label class="$$input">
   Path
-  <input type="text" class="grow" placeholder="src/app/" />
+  <input class="grow" placeholder="src/app/" />
   <span class="$$badge $$badge-neutral $$badge-xs">Optional</span>
 </label>
 ```
 
 ### ~Ghost style
 
-<input type="text" placeholder="Type here" class="input input-ghost" />
+<input placeholder="Type here" class="input input-ghost" />
 
 ```html
-<input type="text" placeholder="Type here" class="$$input $$input-ghost" />
+<input placeholder="Type here" class="$$input $$input-ghost" />
 ```
 
 ### ~With fieldset and fieldset-legend
 
 <fieldset class="fieldset w-xs">
   <legend class="fieldset-legend">What is your name?</legend>
-  <input type="text" class="input" placeholder="Type here" />
+  <input class="input" placeholder="Type here" />
   <p class="label">Optional</p>
 </fieldset>
 
 ```html
 <fieldset class="$$fieldset">
   <legend class="$$fieldset-legend">What is your name?</legend>
-  <input type="text" class="$$input" placeholder="Type here" />
+  <input class="$$input" placeholder="Type here" />
   <p class="$$label">Optional</p>
 </fieldset>
 ```
@@ -143,52 +143,52 @@ classnames:
 ### ~Input colors
 
 <div class="grid gap-4 w-xs">
-  <input type="text" placeholder="neutral" class="input input-neutral" />
-  <input type="text" placeholder="Primary" class="input input-primary" />
-  <input type="text" placeholder="Secondary" class="input input-secondary" />
-  <input type="text" placeholder="Accent" class="input input-accent" />
-  <input type="text" placeholder="Info" class="input input-info" />
-  <input type="text" placeholder="Success" class="input input-success" />
-  <input type="text" placeholder="Warning" class="input input-warning" />
-  <input type="text" placeholder="Error" class="input input-error" />
+  <input placeholder="neutral" class="input input-neutral" />
+  <input placeholder="Primary" class="input input-primary" />
+  <input placeholder="Secondary" class="input input-secondary" />
+  <input placeholder="Accent" class="input input-accent" />
+  <input placeholder="Info" class="input input-info" />
+  <input placeholder="Success" class="input input-success" />
+  <input placeholder="Warning" class="input input-warning" />
+  <input placeholder="Error" class="input input-error" />
 </div>
 
 ```html
-<input type="text" placeholder="neutral" class="$$input $$input-neutral" />
-<input type="text" placeholder="Primary" class="$$input $$input-primary" />
-<input type="text" placeholder="Secondary" class="$$input $$input-secondary" />
-<input type="text" placeholder="Accent" class="$$input $$input-accent" />
+<input placeholder="neutral" class="$$input $$input-neutral" />
+<input placeholder="Primary" class="$$input $$input-primary" />
+<input placeholder="Secondary" class="$$input $$input-secondary" />
+<input placeholder="Accent" class="$$input $$input-accent" />
 
-<input type="text" placeholder="Info" class="$$input $$input-info" />
-<input type="text" placeholder="Success" class="$$input $$input-success" />
-<input type="text" placeholder="Warning" class="$$input $$input-warning" />
-<input type="text" placeholder="Error" class="$$input $$input-error" />
+<input placeholder="Info" class="$$input $$input-info" />
+<input placeholder="Success" class="$$input $$input-success" />
+<input placeholder="Warning" class="$$input $$input-warning" />
+<input placeholder="Error" class="$$input $$input-error" />
 ```
 
 ### ~Sizes
 
 <div class="grid gap-4 w-xs">
-  <input type="text" placeholder="Xsmall" class="input input-xs" />
-  <input type="text" placeholder="Small" class="input input-sm" />
-  <input type="text" placeholder="Medium" class="input input-md" />
-  <input type="text" placeholder="Large" class="input input-lg" />
-  <input type="text" placeholder="Xlarge" class="input input-xl" />
+  <input placeholder="Xsmall" class="input input-xs" />
+  <input placeholder="Small" class="input input-sm" />
+  <input placeholder="Medium" class="input input-md" />
+  <input placeholder="Large" class="input input-lg" />
+  <input placeholder="Xlarge" class="input input-xl" />
 </div>
 
 ```html
-<input type="text" placeholder="Xsmall" class="$$input $$input-xs" />
-<input type="text" placeholder="Small" class="$$input $$input-sm" />
-<input type="text" placeholder="Medium" class="$$input $$input-md" />
-<input type="text" placeholder="Large" class="$$input $$input-lg" />
-<input type="text" placeholder="Xlarge" class="$$input $$input-xl" />
+<input placeholder="Xsmall" class="$$input $$input-xs" />
+<input placeholder="Small" class="$$input $$input-sm" />
+<input placeholder="Medium" class="$$input $$input-md" />
+<input placeholder="Large" class="$$input $$input-lg" />
+<input placeholder="Xlarge" class="$$input $$input-xl" />
 ```
 
 ### ~Disabled
 
-<input type="text" placeholder="You can't touch this" class="input" disabled />
+<input placeholder="You can't touch this" class="input" disabled />
 
 ```html
-<input type="text" placeholder="You can't touch this" class="$$input" disabled />
+<input placeholder="You can't touch this" class="$$input" disabled />
 ```
 
 ## Input types
@@ -201,7 +201,7 @@ Inputs can be used with `validator` class to have validation styles. [See Valida
 
 ### ~Text input with data list suggestion
 
-<input type="text" class="input" placeholder="Which browser do you use" list="browsers"/>
+<input class="input" placeholder="Which browser do you use" list="browsers"/>
 <datalist id="browsers">
   <option value="Chrome"></option>
   <option value="Firefox"></option>
@@ -211,7 +211,7 @@ Inputs can be used with `validator` class to have validation styles. [See Valida
 </datalist>
 
 ```html
-<input type="text" class="$$input" placeholder="Which browser do you use" list="browsers" />
+<input class="$$input" placeholder="Which browser do you use" list="browsers" />
 <datalist id="browsers">
   <option value="Chrome"></option>
   <option value="Firefox"></option>
@@ -250,7 +250,7 @@ Inputs can be used with `validator` class to have validation styles. [See Valida
 <form class="w-full max-w-xs">
   <label class="input validator">
     <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none" stroke="currentColor"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></g></svg>
-    <input type="text" required placeholder="Username" pattern="[A-Za-z][A-Za-z0-9\-]*" minlength="3" maxlength="30" title="Only letters, numbers or dash" />
+    <input required placeholder="Username" pattern="[A-Za-z][A-Za-z0-9\-]*" minlength="3" maxlength="30" title="Only letters, numbers or dash" />
   </label>
   <p class="validator-hint">
     Must be 3 to 30 characters
