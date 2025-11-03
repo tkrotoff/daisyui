@@ -66,7 +66,7 @@ desc: How to use daisyUI from a CDN?
           {data.daisyuiCssSize}kB compressed
         </div>
         {#if onMount}
-          <Clipboard text={`<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />\n<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>`} />
+          <Clipboard text={`<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5" />\n<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>`} />
         {/if}
   
       </div>
@@ -80,7 +80,7 @@ desc: How to use daisyUI from a CDN?
         <pre class="shiki tokyo-night" style="background-color:var(--shiki-bg);color:var(--shiki-punctuation)" tabindex="0"><code><span class="line"><span style="color:var(--shiki-punctuation)">&lt;link</span><span style="color:var(--shiki-attr-name)"> href</span><span style="color:var(--shiki-punctuation)">=</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-attr-value)">https://cdn.jsdelivr.net/npm/daisyui@5/themes.css</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-attr-name)"> rel</span><span style="color:var(--shiki-punctuation)">=</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-attr-value)">stylesheet</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-attr-name)"> type</span><span style="color:var(--shiki-punctuation)">=</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-attr-value)">text/css</span><span style="color:var(--shiki-punctuation)">"</span><span style="color:var(--shiki-punctuation)"> /&gt;</span></span></code></pre>
       </div>
       {#if onMount}
-        <Clipboard text={`<link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />`} />
+        <Clipboard text={`<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" />`} />
       {/if}
     </div>
   
@@ -121,7 +121,7 @@ desc: How to use daisyUI from a CDN?
         {/if}
       </div>
       {#if onMount}
-        <Clipboard text={`<link href="${$combinedUrl}" rel="stylesheet" type="text/css" />`} />
+        <Clipboard text={`<link rel="stylesheet" href="${$combinedUrl}" />`} />
       {/if}
     </div>
     <div class="py-8 flex gap-2 flex-col bg-base-200 text-base-content px-6 rounded-b-btn">

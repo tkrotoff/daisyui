@@ -60,7 +60,7 @@ Create a `src/index.html` file with the following content
     <meta charset="UTF-8">
     <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
-    <link rel="stylesheet" type="text/css" href="../public/output.css">
+    <link rel="stylesheet" href="../public/output.css">
   </head>
   <body>
     <button class="btn">Hello daisyUI</button>

@@ -118,7 +118,7 @@ npm create daisyui
    Or put it in HTML like this:
 
    ```html
-   <link href="/output.css" rel="stylesheet" />
+   <link rel="stylesheet" href="/output.css" />
    ```
 
 3. It doesn't add any scripts in `package.json` file to build your CSS file.

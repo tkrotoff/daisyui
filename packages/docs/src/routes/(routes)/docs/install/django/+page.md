@@ -34,7 +34,7 @@ Create a template file
 <head>
     <title>My Django App</title>
     {% load static %}
-    <link href="{% static 'css/output.css' %}" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="{% static 'css/output.css' %}" />
 </head>
 <body>
     <button class="btn btn-primary">Hello daisyUI</button>
